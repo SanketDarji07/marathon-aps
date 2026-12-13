@@ -1,0 +1,23 @@
+﻿.birthday{--tint:color-mix(in srgb,var(--accent) 9%,white)}
+.birth-trigger,.birth-panel header,.birth-note,.birth-panel nav{display:flex;align-items:center;gap:8px}
+.birth-trigger{justify-content:space-between;border:1px solid #ccd4db;padding:12px;border-radius:9px;font-weight:400;text-align:left}
+.birth-trigger:hover{border-color:var(--accent)}
+.birth-trigger svg,.birth-note button{color:var(--accent)}
+.birthday dialog{margin:auto;padding:0;width:min(396px,94vw);border:0;border-radius:22px;color:var(--navy);background:white;box-shadow:0 24px 80px #10213a44}
+.birthday dialog::backdrop{background:#10213a66;backdrop-filter:blur(4px)}
+.birth-panel header{background:var(--navy);color:white;padding:16px 20px;font-size:20px}
+.birth-panel header button,.birth-note button{margin-left:auto;padding:6px}
+.birth-panel nav{padding:18px 4%;justify-content:space-between;gap:4px}
+.birth-panel nav select{background:var(--tint);border:none;font-size:17px;font-weight:700;padding:10px 5px;width:43%;min-width:0}
+.birth-panel nav select+select{width:29%}
+.birth-panel nav button{padding:4px;color:var(--accent)}
+.birth-days{display:grid;grid-template-columns:repeat(7,1fr);padding:0 4% 16px;gap:3px;text-align:center}
+.birth-days small,.birth-note{font-size:15px;color:#667589}
+.birth-days small{padding-bottom:8px}
+.birth-days button{aspect-ratio:1;border-radius:50%;font-weight:600}
+.birth-days button:disabled{opacity:.28}
+.birth-days button:enabled:hover{background:var(--tint);color:var(--accent)}
+.birth-days button[aria-pressed=true]{background:var(--accent);color:white}
+.birth-note{border-top:1px solid #e6eaf0;padding:10px 5%}
+
+.birth-panel header>svg{color:var(--sun)}
